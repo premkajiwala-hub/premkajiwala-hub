@@ -11,7 +11,7 @@ Product Builder and co-founder of [The Nerds](https://www.thenerds.dev), a studi
 ## Things I've built
 
 - [IndusBrain](https://github.com/indusbrain/indusbrain): a knowledge engine for industrial plants. Every answer carries a citation, and it declines when the evidence is missing. Built for ET AI Hackathon 2026.
-- [thenerds.dev](https://www.thenerds.dev): the studio's website, with a live WebGL scene, custom shaders, real planet physics and page transitions that never reload.
+- [thenerds.dev](https://www.thenerds.dev): the home of The Nerds, the studio I run with a friend. It brings together the projects completed so far and the services on offer, so browse [thenerds.dev](https://www.thenerds.dev) to see the work and find out more.
 - [Mewar Sync](https://github.com/premkajiwala-hub/Mewar_Sync): ledger, inventory and storefront for the artisans of Udaipur, designed so overselling cannot happen. Built for Google Lakecity Hackathon 2026.
 - [GitGremlin](https://github.com/premkajiwala-hub/git-gremlin): pixel-art desktop pets for Windows that do real work, from tracking GitHub contributions to catching leaked secrets.
 - [TaskPilot](https://github.com/premkajiwala-hub/Task-Pilot): a local-first task scheduler. No accounts, no cloud, just one file on your machine.
