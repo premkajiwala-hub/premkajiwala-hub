@@ -1,6 +1,6 @@
 # Prem Kajiwala
 
-Software engineer and co-founder of [The Nerds](https://www.thenerds.dev), a web and software studio in Surat. I design and ship AI-driven software, from the first sketch to production.
+Product Builder and co-founder of [The Nerds](https://www.thenerds.dev), a studio in Surat. I ship products from my own ideas, and from the ideas clients bring me.
 
 [Website](https://www.thenerds.dev) · [LinkedIn](https://www.linkedin.com/in/prem-kajiwala-b3a47b359/) · [Email](mailto:premkajiwala@gmail.com)
 
