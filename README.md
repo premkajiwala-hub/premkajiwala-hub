@@ -25,7 +25,7 @@ Product Builder and co-founder of [The Nerds](https://www.thenerds.dev), a studi
 - **Backend:** FastAPI, Node.js, Express, Django, SQLAlchemy
 - **Desktop:** Electron
 - **Data:** PostgreSQL, MySQL, SQLite, Neo4j, ChromaDB, Firebase, Supabase
-- **AI:** LangGraph, Ollama, Google Gemini, sentence-transformers, RAG, Tesseract OCR
+- **AI:** LangGraph, Ollama, sentence-transformers, RAG, Tesseract OCR
 - **Cloud and DevOps:** AWS, Docker, Terraform, GitHub Actions, Cloudflare, Vercel, Trivy
 - **Tools:** Git, GitHub, Vitest, Playwright
 
