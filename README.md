@@ -2,7 +2,7 @@
 
 Product Builder and co-founder of [The Nerds](https://www.thenerds.dev), a studio in Surat. I ship products from my own ideas, and from the ideas clients bring me.
 
-[Website](https://www.thenerds.dev) · [LinkedIn](https://www.linkedin.com/in/prem-kajiwala-b3a47b359/) · [Email](mailto:premkajiwala@gmail.com)
+[Portfolio](https://premkajiwala.thenerds.dev) · [The Nerds](https://www.thenerds.dev) · [LinkedIn](https://www.linkedin.com/in/prem-kajiwala-b3a47b359/) · [Email](mailto:premkajiwala@gmail.com)
 
 ## In progress
 
@@ -31,4 +31,4 @@ Product Builder and co-founder of [The Nerds](https://www.thenerds.dev), a studi
 
 ## Get in touch
 
-For projects, collaborations or freelance work, reach me at [premkajiwala@gmail.com](mailto:premkajiwala@gmail.com), on [LinkedIn](https://www.linkedin.com/in/prem-kajiwala-b3a47b359/), or through [thenerds.dev](https://www.thenerds.dev).
+For projects, collaborations or freelance work, reach me at [premkajiwala@gmail.com](mailto:premkajiwala@gmail.com), on [LinkedIn](https://www.linkedin.com/in/prem-kajiwala-b3a47b359/), or through [premkajiwala.thenerds.dev](https://premkajiwala.thenerds.dev).
